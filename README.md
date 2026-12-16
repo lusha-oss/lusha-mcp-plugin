@@ -70,10 +70,9 @@ Skills reference Lusha tools by their bare logical name (e.g. `contacts_search`)
 The skills read Lusha's B2B contact and company data through the Lusha MCP server. The
 plugin itself stores no personal data.
 
-- **Where the data comes from.** Lusha builds business contact and company profiles from
-  the Lusha Community Program (members who choose to share their business contacts),
-  publicly available sources, licensed third-party data partners, and business email
-  patterns that are used only after they are verified.
+- **Where the data comes from.** Lusha is the owner of a business intelligence platform.
+  The database is proprietary data of Lusha, based on several sources, including the Lusha
+  Community Program and licensed third-party data vendors.
 - **Legal basis.** Lusha holds business contact data on the basis of legitimate interest,
   not consent. Before a contact in the EU or UK is added, Lusha sends them a notice and
   gives them 14 days to opt out.
