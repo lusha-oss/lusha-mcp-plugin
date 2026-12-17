@@ -65,6 +65,25 @@ Skills reference Lusha tools by their bare logical name (e.g. `contacts_search`)
 
 - A Lusha account with API access
 
+## Data sources, legal basis and opt-out
+
+The skills read Lusha's B2B contact and company data through the Lusha MCP server. The
+plugin itself stores no personal data.
+
+- **Where the data comes from.** Lusha is the owner of a business intelligence platform.
+  The database is proprietary data of Lusha, based on several sources, including the Lusha
+  Community Program and licensed third-party data vendors.
+- **Legal basis.** Lusha holds business contact data on the basis of legitimate interest,
+  not consent. Before a contact in the EU or UK is added, Lusha sends them a notice and
+  gives them 14 days to opt out.
+- **How a listed person opts out.** Anyone can have their details deleted, free, through
+  the [Removal Form](https://www.lusha.com/privacy-center/request-removal/) in the Lusha
+  Privacy Center, or by emailing privacy@lusha.com. Removed contacts go on a permanent
+  suppression list: they are not added back and no longer appear in search or enrichment
+  results, including through this plugin.
+
+Full details are in the [Lusha Privacy Notice](https://www.lusha.com/legal/privacy-notice/).
+
 ## Install
 
 ### Codex
